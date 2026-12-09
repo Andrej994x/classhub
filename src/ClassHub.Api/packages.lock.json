@@ -30,9 +30,9 @@
       },
       "Scalar.AspNetCore": {
         "type": "Direct",
-        "requested": "[2.18.7, )",
-        "resolved": "2.18.7",
-        "contentHash": "JrNu0Sm4TVeJ//ptvAS3yRbT0oobfR8qp0ecf3HIS9zX4V7uSABr+VYEyWT7uyXjhN2ZTrZ/cpwKv7zHjlK8Gg=="
+        "requested": "[3.4.4, )",
+        "resolved": "3.4.4",
+        "contentHash": "oXqt4X9G+2QR7y1gguWjCs4Q4X9aivlKpIAm6v4ktmKOZdjWqUYW7j1eyB/iGr+8uUlUveXBtUR6abqhUTbRVg=="
       },
       "Serilog.AspNetCore": {
         "type": "Direct",
